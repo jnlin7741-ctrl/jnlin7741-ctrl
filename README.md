@@ -144,6 +144,11 @@ Commits authored by this account across public repositories (GitHub commit histo
 | 108 / shabu / 123 | 3 |
 | **Total** | **71** |
 
+## Other repositories
+
+- **27sb** — a second illustrated story site (纱布传 · 二十七好汉) in the same scroll-navigation style as 108 Heroes.
+- **shabu**, **108**, **123** — small page experiments and the initial repository setup.
+
 ## Contact
 
 GitHub: https://github.com/jnlin7741-ctrl
